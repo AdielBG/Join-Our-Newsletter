@@ -11,7 +11,7 @@
       sizes="96x96"
     />
 
-    <title>Join Our Newsletter | devChallenges.io</title>
+    <title>Join Our Newsletter</title>
 
     <!--You are welcome to delete these styles or modify them in your own stylesheet -->
     <style>
@@ -19,11 +19,65 @@
         margin: 0;
         padding: 0;
         box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
       }
 
       body {
         height: 100vh;
+        background-color: #F9FAFB;
       }
+
+      .container{
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        margin-left: 25%;
+        margin-top: 5%;
+        width: 50%;
+      }
+
+      
+
+      h1{
+        font-size: 250%;
+        margin-top: 20px;
+      }
+
+      .descripcion{
+        font-size: x-large;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        color: #6C727F;
+      }
+
+      .formulario{
+        box-shadow: 2px 2px 2px 2px #E5E7EB;
+        border-radius: 10px;
+        padding: 20px;
+      }
+
+      input{
+        font-size: 15px;
+        margin-bottom: 20px;
+        width: 80%;
+        padding: 15px;
+        border-radius: 10px;
+      }
+
+      .inputEmail{
+        text-align: center;
+        font-size: 15px;
+        background-color: #F9FAFB;
+        border: solid 1px #E5E7EB;
+        color: #000000;
+      }
+
+      .inputSubmit{
+        background-color: #284BCE;
+        color: white;
+        border: solid 0px;
+      }
+
 
       .author-info {
         font-size: 14px;
@@ -38,21 +92,28 @@
     </style>
   </head>
   <body>
-    <!-- 
-    Join our newsletter
- 
-    Keep up with our latest collections, exclusive deals, and special offers! We introduce a new collection every week, so stay tuned to snag the hottest items just for you.
- 
-    Enter your email address
- 
-    Subscribe now
- 
-    Your email is 100% confidential and won’t send you any spam.
 
-    -->
+    <div class="container">
+          <img src="resources/logo.svg" alt="Logo">
+          <h1>Join our Newsletter</h1>
+          <p class="descripcion">Keep up whith our latest collections, exclusive deal, and special offers! We introduce a new collection every week, so stay tuned to snag the hottest items just for you.</p>
+
+              <div class=" formulario">
+
+                <form action="#">
+
+                  <input type="email" class="inputEmail" placeholder="Enter your email address"> <br>
+                  <input type="submit" class="inputSubmit" value="Subscribe now">
+                  <p>Your email is 100% confidential and wont send you any spam.</p>
+
+                </form>
+
+              </div>
+
+    </div>
 
     <div class="author-info">
-      Coded by <a href="#">Your Name Here</a> | Challenge by
+      Coded by <a href="#">Adiel Batista Guzmán</a> | Challenge by
       <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
         >devChallenges.io</a
       >.
